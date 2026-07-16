@@ -2,9 +2,6 @@
 
 A machine learning system that classifies emails as **phishing** or **legitimate**, combining TF-IDF text vectorization with hand-engineered features (URL patterns, suspicious keywords, digit density). Built as an end-to-end pipeline — from raw email data to a live, explainable web app — with a lightweight extension exploring Urdu-language phishing detection for the Pakistani market.
 
-**[Live Demo Screenshot / GIF here]**
-
----
 
 ## Overview
 
